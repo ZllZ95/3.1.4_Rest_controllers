@@ -1,0 +1,17 @@
+Index: src/main/resources/templates/users/index.html
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/main/resources/templates/users/index.html b/src/main/resources/templates/users/index.html
+--- a/src/main/resources/templates/users/index.html
++++ b/src/main/resources/templates/users/index.html	(date 1776641667149)
+@@ -245,7 +245,7 @@
+                         </div>
+                         <div class="mb-3">
+                             <label class="form-label">Password</label>
+-                            <input type="password" id="editPassword" class="form-control" placeholder="Leave empty to keep current"/>
++                            <input type="password" id="editPassword" class="form-control" placeholder="Не заполнять, чтобы оставить без изменений"/>
+                         </div>
+                         <div class="mb-3">
+                             <label class="form-label">Role</label>
